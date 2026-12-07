@@ -12,11 +12,11 @@ Web development · Full-stack development · Backend engineering
 
 ### Programming
 <table><tr><td align="center" width="96"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" alt="Python"><br><sub>Python</sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" alt="JavaScript"><br><sub>JavaScript</sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" alt="TypeScript"><br><sub>TypeScript</sub></td></tr></table>
-`SQL`
+SQL
 
 ### Frontend
 <table><tr><td align="center" width="96"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" alt="HTML"><br><sub>HTML</sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" alt="CSS"><br><sub>CSS</sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" alt="React"><br><sub>React</sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="48" alt="Next.js"><br><sub>Next.js</sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=tailwind&theme=dark" width="48" alt="Tailwind CSS"><br><sub>Tailwind CSS</sub></td></tr></table>
-`Jinja2`
+Jinja2
 
 ### Backend
 <table><tr><td align="center" width="96"><img src="https://skillicons.dev/icons?i=flask&theme=dark" width="48" alt="Flask"><br><sub>Flask</sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="48" alt="Node.js"><br><sub>Node.js</sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=express&theme=dark" width="48" alt="Express.js"><br><sub>Express.js</sub></td></tr></table>
@@ -28,7 +28,7 @@ Web development · Full-stack development · Backend engineering
 
 ### Tools and Hosting
 <table><tr><td align="center" width="96"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" alt="Git"><br><sub>Git</sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub"><br><sub>GitHub</sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" alt="VS Code"><br><sub>VS Code</sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" alt="Postman"><br><sub>Postman</sub></td><td align="center" width="96"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" alt="Vercel"><br><sub>Vercel</sub></td></tr></table>
-`DBeaver` `FFmpeg` `PythonAnywhere` `EthioDeploy`
+DBeaver FFmpeg PythonAnywhere EthioDeploy
 
 ## Technical Skills
 | Area | Skills |
